@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 400" width="1160" height="800">
+  <rect width="580" height="400" rx="6" fill="#F4F2EC"/>
+  <!-- Outer Patch Frame -->
+  <rect x="26" y="26" width="528" height="348" rx="4" fill="none" stroke="#111214" stroke-width="10"/>
+  <rect x="42" y="42" width="496" height="316" rx="2" fill="none" stroke="#111214" stroke-width="2.5" stroke-dasharray="10 6"/>
+
+  <g transform="translate(290,200) skewX(-5) translate(-290,-200)">
+    <!-- 3 Architectural Pillars with crisp bevel hairlines -->
+    <rect x="70" y="68" width="130" height="264" fill="#111214"/>
+    <rect x="225" y="68" width="130" height="264" fill="#111214"/>
+    <rect x="380" y="68" width="130" height="264" fill="#111214"/>
+
+    <!-- Bevel facet lines in negative space -->
+    <g stroke="#F4F2EC" stroke-width="2.2" fill="none" opacity="0.85">
+      <rect x="90" y="88" width="90" height="224"/>
+      <line x1="70" y1="68" x2="90" y2="88"/><line x1="200" y1="68" x2="180" y2="88"/>
+      <line x1="70" y1="332" x2="90" y2="312"/><line x1="200" y1="332" x2="180" y2="312"/>
+
+      <rect x="245" y="88" width="90" height="224"/>
+      <line x1="225" y1="68" x2="245" y2="88"/><line x1="355" y1="68" x2="335" y2="88"/>
+      <line x1="225" y1="332" x2="245" y2="312"/><line x1="355" y1="332" x2="335" y2="312"/>
+
+      <rect x="400" y="88" width="90" height="224"/>
+      <line x1="380" y1="68" x2="400" y2="88"/><line x1="510" y1="68" x2="490" y2="88"/>
+      <line x1="380" y1="332" x2="400" y2="312"/><line x1="510" y1="332" x2="490" y2="312"/>
+    </g>
+
+    <!-- Knockout Halo + Solid 'J' and 'W' -->
+    <path d="M 210,126 L 246,126 L 246,226 C 246,264 221,286 184,286 C 147,286 125,264 125,228 L 125,214 L 161,214 L 161,227 C 161,244 170,253 184,253 C 199,253 210,243 210,225 Z"
+          fill="#111214" stroke="#F4F2EC" stroke-width="11" paint-order="stroke" stroke-linejoin="round"/>
+    <path d="M 284,126 L 319,126 L 338,224 L 364,136 L 394,136 L 420,224 L 439,126 L 474,126 L 440,283 L 404,283 L 379,198 L 354,283 L 318,283 Z"
+          fill="#111214" stroke="#F4F2EC" stroke-width="11" paint-order="stroke" stroke-linejoin="miter"/>
+  </g>
+
+</svg>
